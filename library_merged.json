@@ -76,8 +76,8 @@
         "Advanced Persistent Threat Hacking: The Art and Science of Hacking Any Organizations"
       ],
       "summary": "Advanced Persistent Threat Hacking: The Art and Science of Hacking Any Organizations is an in-depth reference to offensive security & methodology. It focuses on core concepts, terminology, and practical takeaways.",
-      "cover_url": "https://security-books.notion.site/image/attachment%3Abe0eeb83-01fc-44c1-8ccb-baaeb8576f7f%3AAdvanced_Persistent_Threat_Hacking-_The_Art_and_Science_of_Hacking_Any_Organization.jpg?table=block&id=2301d398-8558-8033-9fcf-fb13a9266898&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/5177672b-1a6c-41f1-b2ed-34bda486e6a2/Advanced_Persistent_Threat_Hacking.pdf?table=block&id=2301d398-8558-8033-9fcf-fb13a9266898&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768737600000&signature=jMLZoM4VQlfDlk5kMAiOacSlN40m9KfHUMNmS7g1FvY&downloadName=Advanced+Persistent+Threat+Hacking.pdf",
+      "cover_url": "https://m.media-amazon.com/images/I/81Pp++ZAA3L._AC_UF1000,1000_QL80_.jpg",
+      "file_url": "https://github.com/TomaszModrzejewski/Hacking/blob/9dc776cbf773571da029a60eec3e26ca3fb35c9f/Advanced%20Persistent%20Threat%20Hacking%2C%20The%20Art%20%26%20Science...pdf",
       "tracks": [],
       "reading_path": [
         "Programming basics",
@@ -295,8 +295,8 @@
         "Beginning Ethical Hacking with Python 1st ed. Edition"
       ],
       "summary": "Beginning Ethical Hacking with Python 1st ed. Edition is a practical introduction to security-oriented programming. It focuses on automation, tooling, and writing code you can use in real work.",
-      "cover_url": "https://security-books.notion.site/image/attachment%3Aa540885b-3d23-4be8-be51-e912fba687e0%3ABeginning_Ethical_Hacking_with_Python_1st_ed._Edition_by_Sanjib_Sinha.jpg?table=block&id=2301d398-8558-807a-bb49-c0bbfc35478f&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/c7d80fd2-1e74-4020-a085-b0067f55e1e0/Begin_Ethical_Hacking_with_Python.pdf?table=block&id=2301d398-8558-807a-bb49-c0bbfc35478f&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768737600000&signature=vKiYRQ8jzFY2CKdyrcFnQTOcPYi0SzpfrZgb-2Jrpzg&downloadName=Begin+Ethical+Hacking+with+Python.pdf",
+      "cover_url": "https://media.springernature.com/full/springer-static/cover-hires/book/978-1-4842-3891-2",
+      "file_url": "https://github.com/themockingjester/personal/blob/805a0bf6329fd65e53d03d78e1ae7434ba84679f/Beginning%20Ethical%20Hacking%20with%20Python.pdf",
       "tracks": [
         "Programming for Security"
       ],
@@ -385,7 +385,7 @@
       ],
       "summary": "Black Hat GraphQL is a practical guide focused on application security. It emphasizes concrete workflows, practical examples, and how to apply the ideas in real environments. Best for Intermediate / AppSec / API Security; assumed background: Web basics; GraphQL basics helpful.",
       "cover_url": "https://books.google.com/books/content?id=Rsl9EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/00ed1881-4ce6-4539-bae4-3a4ebdb348b7/Black_Hat_GraphQL.pdf?table=block&id=2301d398-8558-801d-a99d-d6f120012b2b&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=70UsLWqE65X3D7CEXXTaIwqE8YaD0wTScKQJ9jVAaj8&downloadName=Black+Hat+GraphQL.pdf",
+      "file_url": "https://github.com/Raunaksplanet/My-CyberSecurity-Store/blob/ee4ae8531526eff30267df18215a2888a53c841b/Books/BlackHat%20GraphQL.pdf",
       "tracks": [
         "Bug Bounty / Web App Pentesting"
       ],
@@ -476,8 +476,8 @@
         "Bug Bounty Playbook - Alex Thomas"
       ],
       "summary": "Bug Bounty Playbook - Alex Thomas is a working-level guide to web application security. It focuses on common vuln classes, testing workflow, and practical exploitation.",
-      "cover_url": "https://security-books.notion.site/image/attachment%3A1cc729d0-0e4e-4661-9965-b4610e7f3b26%3ABug_Bounty_Playbook.jpg?table=block&id=2301d398-8558-806c-88a5-fdfb712b4674&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/fa46f3f7-5f0b-4eea-9f3f-45f3ec0512a3/Bug_Bounty_Playbook.pdf?table=block&id=2301d398-8558-806c-88a5-fdfb712b4674&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=TAK4Ul9PUBi1JnEbla98QCJ42XqWaq89wHfFsEsdeRQ&downloadName=Bug+Bounty+Playbook.pdf",
+      "cover_url": "https://cdn.prod.website-files.com/668e9bdbb7c202d8fff20b3d/668f2b27690aaab2e1391131_EGzBGivX4AA3fXz-1283x2048.jpeg",
+      "file_url": "https://github.com/m0chan/BugBounty/blob/7dd93ae8e47ba64778a2ba961fca4098912661f1/Bug%20Bounty%20Playbook.pdf",
       "tracks": [
         "Bug Bounty / Web App Pentesting"
       ],
@@ -554,8 +554,8 @@
         "Burp Suite Essentials"
       ],
       "summary": "Burp Suite Essentials is a working-level guide to web application security. It focuses on common vuln classes, testing workflow, and practical exploitation.",
-      "cover_url": "https://security-books.notion.site/image/attachment%3A3fb8966c-a4b1-4b63-8761-86100024ef70%3ABurp_Suite_Essentials_by_Akash_Mahajan.jpg?table=block&id=2301d398-8558-8048-b8c3-f262c71c2242&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/27073f2f-0feb-445c-966e-1779a3aa5b46/Burp_Suite_Essentials.pdf?table=block&id=2301d398-8558-8048-b8c3-f262c71c2242&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=gk4T86524fhBJI4wU_TF36ZNiEm4Aypn-gxSa5K6IUY&downloadName=Burp+Suite+Essentials.pdf",
+      "cover_url": "https://m.media-amazon.com/images/I/71qM-7EZJjL._AC_UF1000,1000_QL80_.jpg",
+      "file_url": "https://edu.anarcho-copy.org/Against%20Security%20-%20Self%20Security/Burp%20Suite%20Essentials.pdf",
       "tracks": [],
       "reading_path": [
         "Web basics (HTTP, cookies, sessions)",
@@ -697,8 +697,8 @@
         "Computer Security Fundamentals 3rd Edition"
       ],
       "summary": "Computer Security Fundamentals 3rd Edition is a working-level guide to computer science foundations. It focuses on core concepts, terminology, and practical takeaways.",
-      "cover_url": "https://security-books.notion.site/image/attachment%3Ae0618004-6755-49d7-9d94-5c0c3bcea7e2%3AComputer_Security_Fundamentals_3rd_Edition_by_William_Chuck_Easttom.jpg?table=block&id=2301d398-8558-800c-85a6-c80c0d3488ba&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/7a3a8257-c74b-4619-ba94-767e9968b94f/Computer_Security_Fundamentals.pdf?table=block&id=2301d398-8558-800c-85a6-c80c0d3488ba&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=TXOZh1MZx2z-Sjfi6JYPjP7dCPI0fvoZT3F0VMBA_-s&downloadName=Computer+Security+Fundamentals.pdf",
+      "cover_url": "https://m.media-amazon.com/images/I/51vWcc5PifL._AC_UF1000,1000_QL80_.jpg",
+      "file_url": "https://ptgmedia.pearsoncmg.com/images/9780789757463/samplepages/9780789757463.pdf",
       "tracks": [],
       "reading_path": [
         "Programming basics",
@@ -913,8 +913,8 @@
         "Digital Forensics and Incident Response"
       ],
       "summary": "Digital Forensics and Incident Response is a working-level guide to dfir & forensics. It focuses on core concepts, terminology, and practical takeaways.",
-      "cover_url": "https://security-books.notion.site/image/attachment%3A7e3c2e18-7025-4fbf-a338-bf3a51ee2242%3ADigital_Forensics_and_Incident_Response_by_Gerard_Johansen.jpg?table=block&id=2301d398-8558-806b-aa41-e1c05f7eb4bd&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/73a5354b-5b9b-4883-8565-0a71c66096cc/Digital_Forensics_and_Incident_Respone.pdf?table=block&id=2301d398-8558-806b-aa41-e1c05f7eb4bd&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=ERvE0JH9CZBRiiAf9DclRR8mUzMy5u1w5i6SeHqpYio&downloadName=Digital+Forensics+and+Incident+Respone.pdf",
+      "cover_url": "https://m.media-amazon.com/images/I/81tCqp9xrGL._AC_UF1000,1000_QL80_.jpg",
+      "file_url": "https://github.com/PacktPublishing/Digital-Forensics-and-Incident-Response-Third-Edition-Audiobook/blob/780b73e5e0bfb805da8f3e8a579eaaf24f267b43/Digital%20Forensics%20and%20Incident%20Response_supplementary%20materials.pdf",
       "tracks": [
         "Blue Team / IR"
       ],
@@ -1154,8 +1154,8 @@
         "Foundations of Python Network Programming: The comprehensive guide to building network applications with Python - Second Edition"
       ],
       "summary": "Foundations of Python Network Programming: The comprehensive guide to building network applications with Python - Second Edition is a working-level guide to networking for security. It focuses on protocol fundamentals, packet analysis, and traffic-driven investigation.",
-      "cover_url": "https://security-books.notion.site/image/attachment%3A9ba55fcf-08b5-403e-81a3-bd0a57ecf08a%3AFoundations_of_Python_Network_Programming-_The_comprehensive_guide_to_building_network_applications_with_Python_(Books_for_Professionals_by_Professionals)_by_John_Goerzen.jpg?table=block&id=2301d398-8558-80d5-9d16-f1125cb91f2c&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/30aca15d-f734-4fd7-9459-bb9bdd50138d/Foundations_of_Python_Network_Programming__The_comprehensive_guide_to_building_network_applications_with_Python_-Apress_(2010).pdf?table=block&id=2301d398-8558-80d5-9d16-f1125cb91f2c&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=WQ147mbmS4-yxnS3WWYfQdiKcTzNkf8t8tIghC3t7kU&downloadName=Foundations+of+Python+Network+Programming_+The+comprehensive+guide+to+building+network+applications+with+Python+-Apress+%282010%29.pdf",
+      "cover_url": "https://media.springernature.com/full/springer-static/cover-hires/book/978-1-4302-3004-5",
+      "file_url": "https://github.com/nguyenkools/Python/blob/bf8cba39f86e4b2d1bb16df5dc3bee6a46b67dd3/Foundations%20of%20Python%20Network%20Programming%2C%202nd%20Edition.pdf",
       "tracks": [
         "Networking for Security",
         "Programming for Security"
@@ -1225,8 +1225,8 @@
       ]
     },
     {
-      "id": "gray-hat-hacking-the-ethical-hackers-handbook-3rd-edition",
-      "title": "Gray Hat Hacking the Ethical Hackers Handbook 3rd Edition",
+      "id": "gray-hat-hacking-the-ethical-hackers-handbook-4th-edition",
+      "title": "Gray Hat Hacking the Ethical Hackers Handbook 4th Edition",
       "publisher": "McGraw-Hill",
       "subject": "Offensive Security & Methodology",
       "difficulty": "Intermediate",
@@ -1234,11 +1234,11 @@
         "Red Team"
       ],
       "variants": [
-        "Gray Hat Hacking the Ethical Hackers Handbook 3rd Edition"
+        "Gray Hat Hacking the Ethical Hackers Handbook 4th Edition"
       ],
       "summary": "Gray Hat Hacking the Ethical Hackers Handbook 3rd Edition is a working-level guide to offensive security & methodology. It focuses on core concepts, terminology, and practical takeaways.",
-      "cover_url": "https://security-books.notion.site/image/attachment%3Acc7db8ad-3297-4fda-b4a8-16c772c37a0f%3AGray_Hat_Hacking_the_Ethical_Hackers_Handbook_3rd_Edition.jpg?table=block&id=2301d398-8558-806b-83db-c097bcb86974&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/916435b1-79ae-4832-b6c0-b0715c5876c0/Gray_Hat_Hacking.pdf?table=block&id=2301d398-8558-806b-83db-c097bcb86974&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=IhrtOAfdn2rZH0i4ObPtKX22GiwgE6I-dMwoRuTFxgE&downloadName=Gray+Hat+Hacking.pdf",
+      "cover_url": "https://m.media-amazon.com/images/I/61YyYvHeJ7L._AC_UF1000,1000_QL80_.jpg",
+      "file_url": "https://github.com/bhatvinayak/Ethical-hacking-Books/blob/c276e040539a7a6b55f56bef27cfa74fcb60b5ad/dlfeb.com.Gray.Hat.Hacking.The.Ethical.Hacker.s.Handbook.Fourth.Edition.Networking.Communication.OMG.pdf",
       "tracks": [],
       "reading_path": [
         "Programming basics",
@@ -1246,7 +1246,7 @@
         "Reading docs & using libraries",
         "Write small security tools",
         "Testing & debugging your scripts",
-        "Gray Hat Hacking the Ethical Hackers Handbook 3rd Edition"
+        "Gray Hat Hacking the Ethical Hackers Handbook 4th Edition"
       ]
     },
     {
@@ -1282,8 +1282,8 @@
       ]
     },
     {
-      "id": "hacking-the-art-of-exploitation-2nd-edition-2nd-edition",
-      "title": "Hacking: The Art of Exploitation, 2nd Edition 2nd Edition",
+      "id": "hacking-the-art-of-exploitation-2nd-edition",
+      "title": "Hacking: The Art of Exploitation 2nd Edition",
       "publisher": "No Starch Press",
       "subject": "Offensive Security & Exploitation",
       "difficulty": "Intermediate",
@@ -1294,11 +1294,11 @@
         "Red Team"
       ],
       "variants": [
-        "Hacking: The Art of Exploitation, 2nd Edition 2nd Edition"
+        "Hacking: The Art of Exploitation, 2nd Edition"
       ],
       "summary": "Hacking: The Art of Exploitation, 2nd Edition 2nd Edition is a working-level guide to offensive security & exploitation. It focuses on core concepts, terminology, and practical takeaways.",
       "cover_url": "https://security-books.notion.site/image/attachment%3Acb0b3ddc-f38e-4014-8ee2-5b26887e760f%3AHacking-_The_Art_of_Exploitation_2nd_Edition_2nd_Edition_by_Jon_Erickson.jpg?table=block&id=2301d398-8558-80d3-840b-e1d4b791a815&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/c86e45a4-a1fa-4d5b-ab7d-c7fb5279e7b6/hacking-the-art-of-exploitation.pdf?table=block&id=2301d398-8558-80d3-840b-e1d4b791a815&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=JDuU7YURu8zJ8Kf4DbSdPKXlln_Xg_iup8P2CGrWHU4&downloadName=hacking-the-art-of-exploitation.pdf",
+      "file_url": "https://repo.zenk-security.com/Magazine%20E-book/Hacking-%20The%20Art%20of%20Exploitation%20(2nd%20ed.%202008)%20-%20Erickson.pdf",
       "tracks": [
         "Penetration Testing"
       ],
@@ -1308,7 +1308,7 @@
         "Reading docs & using libraries",
         "Write small security tools",
         "Testing & debugging your scripts",
-        "Hacking: The Art of Exploitation, 2nd Edition 2nd Edition"
+        "Hacking: The Art of Exploitation 2nd Edition"
       ]
     },
     {
@@ -1351,7 +1351,7 @@
       ],
       "summary": "Hands-On AWS Penetration Testing with Kali Linux is a working-level guide to cloud and DevSecOps security. It focuses on IAM, cloud threat models, and securing modern delivery pipelines. Expect exercises you can translate into repeatable practice.",
       "cover_url": "https://security-books.notion.site/image/attachment%3Ae99ad2fa-d5be-46a2-899a-55deed8b5e9f%3AHands-On_AWS_Penetration_Testing_with_Kali_Linux-_Set_up_a_virtual_lab_and_pentest_major_AWS_services_including_EC2_S3_Lambda_and_CloudFormation_by_Karl_Gilbert_Benjamin_Caudill.jpg?table=block&id=2301d398-8558-805e-b9d6-eb00df3d6608&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/984757b7-1851-477b-ae9a-27d59ae3047f/Hands-On_AWS_Penetration_Testing_with_Kali_Linux.pdf?table=block&id=2301d398-8558-805e-b9d6-eb00df3d6608&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=GU0oNFbUBSHvLsq7z533xGsTChorl5TtGUcxwtjZoZw&downloadName=Hands-On+AWS+Penetration+Testing+with+Kali+Linux.pdf",
+      "file_url": "http://pub.deadnet.se/Books_on_Tech_Survival_woodworking_foraging_etc/handsonawspenetrationtestingwithkalilinux.pdf",
       "tracks": [
         "Linux Security"
       ],
@@ -1435,7 +1435,7 @@
       ],
       "summary": "Honeypots and Routers: Collecting Internet Attacks 1st Edition is a working-level guide to networking for security. It focuses on protocol fundamentals, packet analysis, and traffic-driven investigation.",
       "cover_url": "https://security-books.notion.site/image/attachment%3A8639ad36-b37c-42b5-bc88-07908fd707fe%3AHoneypots_and_Routers-_Collecting_Internet_Attacks_1st_Edition_by_Mohssen_Mohammed_Habib-ur_Rehman.jpg?table=block&id=2301d398-8558-804f-a9b6-df7b3e2b71d9&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/58696fec-f28d-4973-9594-508b8d89cfd4/Honeypots_and_Routers__Collecting_Internet_Attacks.pdf?table=block&id=2301d398-8558-804f-a9b6-df7b3e2b71d9&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=ywym42_xWc-yfYYNzpPghz7PEokPkp6YYq1btlPePjQ&downloadName=Honeypots+and+Routers_+Collecting+Internet+Attacks.pdf",
+      "file_url": "https://pdfcoffee.com/honeypots-and-routers-collecting-internet-attacks-pdf-free.html",
       "tracks": [],
       "reading_path": [
         "TCP/IP fundamentals",
@@ -1804,7 +1804,7 @@
       ],
       "summary": "Linux Basics for Hackers is a practical guide focused on linux & ops. It emphasizes concrete workflows, practical examples, and how to apply the ideas in real environments. Best for Beginner / Red Team / Foundations; assumed background: None (basic CLI).",
       "cover_url": "https://covers.openlibrary.org/b/id/8508154-L.jpg",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/f777a727-111a-4600-8d32-e36efaf77b93/Linux_Basics_for_Hackers_2nd_Edition.pdf?table=block&id=2301d398-8558-8049-8c9f-e98b7337e4ab&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768737600000&signature=JOy6L1bDdHM3lZ_xQWNQp93xZqW7QJPjyiVYnv4dNDU&downloadName=Linux+Basics+for+Hackers%2C+2nd+Edition.pdf",
+      "file_url": "https://kea.nu/files/textbooks/humblesec/linuxbasicsforhackers.pdf",
       "tracks": [
         "Linux Security"
       ],
@@ -1831,7 +1831,7 @@
       ],
       "summary": "Linux Firewalls: Attack Detection and Response with iptables, psad, and fwsnort 1st Edition is a practical introduction to networking & protocol security. It focuses on core concepts, terminology, and practical takeaways.",
       "cover_url": "https://security-books.notion.site/image/attachment%3A3d081820-2af0-4754-8c3c-403faaebb3d6%3ALinux_Firewalls-_Attack_Detection_and_Response_with_iptables_psad_and_fwsnort_1st_Edition_by_Michael_Rash.jpg?table=block&id=2301d398-8558-80fb-89e7-ec7eb79bd979&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/3b13098d-497b-481b-ae13-f24ec8f1802d/Linux_Firewalls.pdf?table=block&id=2301d398-8558-80fb-89e7-ec7eb79bd979&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768737600000&signature=cT-wRBn4S0cYt29xqxU2MRhUOfgb8BXlcBbboTrqdT8&downloadName=Linux+Firewalls.pdf",
+      "file_url": "https://linuxbg.eu/books/Linux%20Firewalls.pdf",
       "tracks": [
         "Blue Team / IR",
         "Linux Security"
@@ -1918,7 +1918,7 @@
       ],
       "summary": "Malware Data Science: Attack Detection and Attribution is a practical guide focused on malware & reverse engineering. You’ll learn to analyze real-world malware and reverse engineer binaries, with concrete examples and workflows. Best for Advanced / Blue/Red / Detection Research; assumed background: Python; stats/ML…",
       "cover_url": "https://covers.openlibrary.org/b/id/8510858-L.jpg",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/2f333cc4-c070-44e3-b165-e7d0f57da3b5/Malware_Data_Science_2018.pdf?table=block&id=2301d398-8558-8082-af39-d1f6bd25114f&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=matqPUlRZZVCg3iKZ9xC7jNlaTx1ZH6R34N91WaDLYE&downloadName=Malware+Data+Science+2018.pdf",
+      "file_url": "https://dokumen.pub/malware-data-science-attack-detection-and-attribution-9781593278601-1593278608-e-7766170.html",
       "tracks": [
         "Blue Team / IR",
         "Programming for Security",
@@ -1952,7 +1952,7 @@
       ],
       "summary": "Mastering pfSense: Manage, secure, and monitor your on-premise and cloud network with pfSense, 2nd Edition is a working-level guide to cloud and DevSecOps security. It focuses on IAM, cloud threat models, and securing modern delivery pipelines.",
       "cover_url": "https://security-books.notion.site/image/attachment%3Abb96bd6d-33f3-4fd9-b298-928c846de3c0%3AMastering_pfSense-_Manage_secure_and_monitor_your_on-premise_and_cloud_network_with_pfSense_2nd_Edition_by_David_Zientara.jpg?table=block&id=2301d398-8558-80d3-92e5-cf79c162d493&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/08198b37-6032-4b31-b903-87f5820c8e54/Mastering_pfSense.pdf?table=block&id=2301d398-8558-80d3-92e5-cf79c162d493&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=ZZ7A_rG_sFtMcTaqRsUu1l-dJutywkqf2IMQG-orKy4&downloadName=Mastering+pfSense.pdf",
+      "file_url": "https://security-books.notion.site/",
       "tracks": [
         "Networking for Security"
       ],
@@ -2023,7 +2023,7 @@
       ],
       "summary": "Network Attacks and Exploitation: A Framework 1st Edition is a working-level guide to networking for security. It focuses on protocol fundamentals, packet analysis, and traffic-driven investigation.",
       "cover_url": "https://security-books.notion.site/image/attachment%3A16d4cf5d-c596-4b2f-8d85-b5f5dfe2d6cd%3ANetwork_Attacks_and_Exploitation-_A_Framework_1st_Edition_by_Matthew_Monte.jpg?table=block&id=2301d398-8558-807c-a33c-e2df17f29108&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/e0d3ef15-3dfc-4f79-bc2f-49ede0ea3bec/Network_Attacks_and_Exploitation.pdf?table=block&id=2301d398-8558-807c-a33c-e2df17f29108&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=JBwjKnS-uAkvBcTyp-f_I-TOR-Xgg_wbX_VnjziURic&downloadName=Network+Attacks+and+Exploitation.pdf",
+      "file_url": "https://lira.epac.to/DOCS-TECH/Hacking/Attack/Network%20Attacks%20and%20Exploitation.pdf",
       "tracks": [
         "Penetration Testing",
         "Networking for Security"
@@ -2055,7 +2055,7 @@
       ],
       "summary": "Network Security Through Data Analysis: From Data to Action 2nd Edition is a working-level guide to networking for security. It focuses on protocol fundamentals, packet analysis, and traffic-driven investigation.",
       "cover_url": "https://security-books.notion.site/image/attachment%3A5858b9a1-f3de-48ea-8ff7-613a8d857acd%3ANetwork-security-through-data-analysis.jpg?table=block&id=2301d398-8558-80a9-b811-e52b64092457&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/6873f5ac-1e65-421e-b3c8-615596b72424/Network_Security_Through_Data_Analysis_2nd_Edition.pdf?table=block&id=2301d398-8558-80a9-b811-e52b64092457&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=wWpX-lkfj0LXsR4EoxakDCt3zu2bPESrNzN7r0TMRyE&downloadName=Network+Security+Through+Data+Analysis%2C+2nd+Edition.pdf",
+      "file_url": "https://sar.ac.id/stmik_ebook/prog_file_file/EcuTHbNQtg.pdf",
       "tracks": [
         "Networking for Security"
       ],
@@ -2070,8 +2070,8 @@
       ]
     },
     {
-      "id": "nmap-network-exploration-and-security-auditing-cookbook-second-edition-network-d",
-      "title": "Nmap: Network Exploration and Security Auditing Cookbook - Second Edition: Network discovery and security scanning at your fingertips 2nd Revised edition",
+      "id": "nmap6-network-exploration-and-security-auditing-cookbook-second-edition-network-d",
+      "title": "Nmap 6: Network Exploration and Security Auditing Cookbook - Second Edition: Network discovery and security scanning at your fingertips 2nd Revised edition",
       "publisher": "Packt",
       "subject": "Networking & Protocol Security",
       "difficulty": "Advanced",
@@ -2083,11 +2083,11 @@
         "Protocols"
       ],
       "variants": [
-        "Nmap: Network Exploration and Security Auditing Cookbook - Second Edition: Network discovery and security scanning at your fingertips 2nd Revised edition"
+        "Nmap 6: Network Exploration and Security Auditing Cookbook - Second Edition: Network discovery and security scanning at your fingertips 2nd Revised edition"
       ],
       "summary": "Nmap: Network Exploration and Security Auditing Cookbook - Second Edition: Network discovery and security scanning at your fingertips 2nd Revised edition is an in-depth reference to networking for security. It focuses on protocol fundamentals, packet analysis, and traffic-driven investigation. Expect exercises you can translate into repeatable practice.",
       "cover_url": "https://security-books.notion.site/image/attachment%3Ab6bbdd16-197b-4aef-9c4d-b6acd512daae%3ANmap_Network_Exploration_and_Security_Auditing_Cookbook_2nd_Edition.jpg?table=block&id=2301d398-8558-80aa-b834-d9c35877a156&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/94b80e9b-6efa-4ddb-913a-464fd730c0a5/Nmap_Network_Exploration_and_Security_Auditing_Cookbook_2nd_Edition.pdf?table=block&id=2301d398-8558-80aa-b834-d9c35877a156&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=zWi0gz_J2EduzRV8X8gxDkUnejR27UNmqHnmkzbbM_c&downloadName=Nmap+Network+Exploration+and+Security+Auditing+Cookbook+2nd+Edition.pdf",
+      "file_url": "https://github.com/InspectorDidi/Hacking-Books/blob/feb1fe441f32d1f8c47613cb0e102a5d5a3a39b5/Nmap%206-%20Network%20Exploration%20and%20Security%20Auditing%20Cookbook.pdf",
       "tracks": [
         "Networking for Security"
       ],
@@ -2097,13 +2097,13 @@
         "Packet capture basics (pcap)",
         "Wireshark filtering & analysis",
         "DNS/HTTP/TLS/SMB in practice",
-        "Nmap: Network Exploration and Security Auditing Cookbook - Second Edition: Network discovery and security scanning at your fingertips 2nd Revised edition",
+        "Nmap 6: Network Exploration and Security Auditing Cookbook - Second Edition: Network discovery and security scanning at your fingertips 2nd Revised edition",
         "Follow-up: build a small lab/project to apply the concepts"
       ]
     },
     {
       "id": "operating-system-concepts-10th-edition",
-      "title": "Operating System Concepts, 10th Edition",
+      "title": "Operating System Concepts 10th Edition",
       "publisher": "Wiley",
       "subject": "Computer Science Foundations",
       "difficulty": "Intermediate",
@@ -2112,11 +2112,11 @@
         "Systems"
       ],
       "variants": [
-        "Operating System Concepts, 10th Edition"
+        "Operating System Concepts 10th Edition"
       ],
       "summary": "Operating System Concepts, 10th Edition is a working-level guide to computer science foundations. It focuses on core concepts, terminology, and practical takeaways.",
       "cover_url": "https://security-books.notion.site/image/attachment%3A86ab0fb7-9ada-44f3-b909-376dad2e8fb7%3AOperating_System_Concepts_10th_Edition_by_Abraham_Silberschatz_Peter_B._Galvin_Greg_Gagne.jpg?table=block&id=2301d398-8558-8055-88f2-e1bbf64f32d8&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/de7696bc-60d9-408b-87eb-c3f4ff5e2b16/Wiley_-_Operating_System_Concepts_-_10th_Edition.pdf?table=block&id=2301d398-8558-8055-88f2-e1bbf64f32d8&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=h4l-_EIPTa2lXmtU7geVms0-YK69zXrO8FtamllA7I4&downloadName=Wiley+-+Operating+System+Concepts+-+10th+Edition.pdf",
+      "file_url": "https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf",
       "tracks": [],
       "reading_path": [
         "Programming basics",
@@ -2124,12 +2124,12 @@
         "Reading docs & using libraries",
         "Write small security tools",
         "Testing & debugging your scripts",
-        "Operating System Concepts, 10th Edition"
+        "Operating System Concepts 10th Edition"
       ]
     },
     {
       "id": "penetration-testing-no-starch-press",
-      "title": "Penetration Testing",
+      "title": "Penetration Testing A Hands-On Introduction to Hacking 1st Edition",
       "publisher": "No Starch Press",
       "subject": "Offensive Security & Methodology",
       "difficulty": "Beginner–Intermediate",
@@ -2147,7 +2147,7 @@
       ],
       "summary": "Penetration Testing is a practical guide focused on offensive security & methodology. You’ll learn to plan and execute penetration tests end-to-end, with concrete examples and workflows. Best for Beginner–Intermediate / Red Team / Pentesting; assumed background: Networking; Linux; scripting.",
       "cover_url": "https://covers.openlibrary.org/b/id/8514158-L.jpg",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/fd7521d7-80de-43bb-984d-75c86ffa0c72/Penetration_testing_a_Hands-on_introduction_to_Hacking.pdf?table=block&id=2301d398-8558-805b-bc1e-e9ca8290bccf&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=3hOvprXhGO5poTO8EOjJDXm-kKWVPQrYKOsQ5aZy-K4&downloadName=Penetration+testing+a+Hands-on+introduction+to+Hacking.pdf",
+      "file_url": "https://repo.zenk-security.com/Magazine%20E-book/Penetration%20Testing%20-%20A%20hands-on%20introduction%20to%20Hacking.pdf",
       "tracks": [
         "Linux Security",
         "Networking for Security"
@@ -2415,7 +2415,7 @@
       ],
       "summary": "Practical Mobile Forensics - Third Edition: A hands-on guide to mastering mobile forensics for the iOS, Android, and the Windows Phone platforms is a working-level guide to Active Directory / Windows domain security. It focuses on identity abuse primitives, Kerberos/LDAP concepts, and escalation patterns. Expect exercises you can translate into repeatable…",
       "cover_url": "https://security-books.notion.site/image/attachment%3A32071a14-8e25-4d4c-8b9b-1750836ea24d%3APractical_Mobile_Forensics_-_Third_Edition-_A_hands-on_guide_to_mastering_mobile_forensics_for_the_iOS_Android_and_the_Windows_Phone_platforms_3rd_ed._Edition_by_Rohit_Tamma_Oleg_Skulkin_Heather_Mahalik_Satish_Bommisetty.jpg?table=block&id=2301d398-8558-8021-a4b4-e20bb9ce5437&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/d3e45a4b-933d-470f-82d2-335c581a91de/Practical_Moblie_Forensiscs_3rd.pdf?table=block&id=2301d398-8558-8021-a4b4-e20bb9ce5437&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=Rx18rFRPQHRXXVs69Dkms1zGgHp59KQ0OisB-Vssv3M&downloadName=Practical+Moblie+Forensiscs+3rd.pdf",
+      "file_url": "https://security-books.notion.site/",
       "tracks": [
         "Windows Security"
       ],
@@ -2538,7 +2538,7 @@
       ],
       "summary": "Real-World Bug Hunting is a practical guide focused on application security. You’ll learn to plan and execute penetration tests end-to-end, with concrete examples and workflows. Best for Intermediate / AppSec / Bug Bounty; assumed background: Web basics; HTTP; Burp helpful.",
       "cover_url": "https://books.google.com/books/content?id=CjY9DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/fd93928a-c143-4c90-8975-06918ff87b24/Real-World_Bug_Hunting_-_A_Field_Guide_to_Web_Hacking_by_Peter_Yaworski.pdf?table=block&id=2301d398-8558-8001-8fb3-fa03943bedd5&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768737600000&signature=ZLHbpiEwLyOQqtqXZBmh9xJZ5A9rWgTPRhHCIzENILs&downloadName=Real-World+Bug+Hunting+-+A+Field+Guide+to+Web+Hacking+by+Peter+Yaworski.pdf",
+      "file_url": "https://github.com/fmottamendes/Hacking-related-books/blob/7c0502719a461c09a53af0452938c7bee465dc63/Real-World%20Bug%20Hunting%20-%20A%20Field%20Guide%20to%20Web%20Hacking%20by%20Peter%20Yaworski.pdf",
       "tracks": [
         "Bug Bounty / Web App Pentesting",
         "Blue Team / IR"
@@ -2797,7 +2797,7 @@
       ],
       "summary": "Social Engineering: The Science of Human Hacking is a practical guide focused on social engineering. You’ll learn to plan and execute penetration tests end-to-end; understand and defend against human-factor attacks, with concrete examples and workflows. Best for Beginner–Intermediate / Social Engineering / Awareness;…",
       "cover_url": "https://security-books.notion.site/image/attachment%3A432ffb9f-c719-4be5-809c-74730ad4a561%3ASocial_Engineering_1st_Edition_by_Christopher_Hadnagy.jpg?table=block&id=2301d398-8558-80ea-9517-c5aa4d72550c&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/aaa79d3c-2a1a-47ef-a2e5-3b40858a0982/Social_Engineering_-_The_Art_of_Human_Hacking.pdf?table=block&id=2301d398-8558-80ea-9517-c5aa4d72550c&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=_CpY0oG5fna09WJtac6muL1dgtQI7vdEQljw6alUMCU&downloadName=Social+Engineering+-+The+Art+of+Human+Hacking.pdf",
+      "file_url": "https://github.com/Mr6MJT/LearnForFREE/blob/92aaa0ea24d9cd02aeebf29d36965464da845cf2/Social%20Engineering%20The%20Art%20of%20Human%20Hacking.pdf",
       "tracks": [],
       "reading_path": [
         "Programming basics",
@@ -3164,7 +3164,7 @@
       ],
       "summary": "The Complete Guide to Shodan: Collect. Analyze. Visualize. Make Internet Intelligence Work For You is a working-level guide to web application security. It focuses on common vuln classes, testing workflow, and practical exploitation.",
       "cover_url": "https://security-books.notion.site/image/attachment%3A504b15ba-4caf-4d9c-b29a-781bacaf5e04%3AThe_Complete_Guide_to_Shodan-_Collect._Analyze._Visualize._Make_Internet_Intelligence_Work_For_You_by_John_Matherly.jpg?table=block&id=2301d398-8558-80bd-a9d7-f2296295a2a4&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/3b475a62-038b-4afd-8064-a0da25994fde/Complete_Guide_to_Shodan.pdf?table=block&id=2301d398-8558-80bd-a9d7-f2296295a2a4&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=QNpGqeTSoySsMRiYXg--2r8sOaOsWhrfWm_S-Q5fiQs&downloadName=Complete+Guide+to+Shodan.pdf",
+      "file_url": "https://security-books.notion.site/",
       "tracks": [],
       "reading_path": [
         "Web basics (HTTP, cookies, sessions)",
@@ -3258,7 +3258,7 @@
       ],
       "summary": "The Hacker Playbook 3: Practical Guide To Penetration Testing is a working-level guide to offensive security & methodology. It focuses on core concepts, terminology, and practical takeaways. Expect exercises you can translate into repeatable practice.",
       "cover_url": "https://security-books.notion.site/image/attachment%3Ae160466d-ed8a-46c4-a235-ef5c9f1d1ae4%3AThe_Hacker_Playbook_3-_Practical_Guide_To_Penetration_Testing_by_Peter_Kim.jpg?table=block&id=2301d398-8558-8055-9dea-efae48da2522&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/24dfac0e-cddc-4703-a2ba-2a6df895d89f/The_Hacker_Playbook_3_Practical_Guide_To_Penetration_Testing.pdf?table=block&id=2301d398-8558-8055-9dea-efae48da2522&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=Lg9TeMEa9iiLbuNsDlwIzhm8YEXuuUSwMRjAKP3OS4Y&downloadName=The+Hacker+Playbook+3+Practical+Guide+To+Penetration+Testing.pdf",
+      "file_url": "https://github.com/fmottamendes/Hacking-related-books/blob/7c0502719a461c09a53af0452938c7bee465dc63/The%20Hacker%20Playbook%203%20-%20Practical%20Guide%20To%20Penetration%20Testing%20by%20Peter%20Kim.pdf",
       "tracks": [],
       "reading_path": [
         "Programming basics",
@@ -3461,7 +3461,7 @@
       ],
       "summary": "The Tangled Web: A Guide to Securing Modern Web Applications is a practical guide focused on application security. It emphasizes concrete workflows, practical examples, and how to apply the ideas in real environments. Best for Intermediate / AppSec / Web Fundamentals; assumed background: HTTP; browser/web architecture.",
       "cover_url": "https://security-books.notion.site/image/attachment%3A37adf28a-7eda-4f73-969c-6a8132ec2f44%3AThe_Tangled_Web-_A_Guide_to_Securing_Modern_Web_Applications_1st_Edition_by_Michal_Zalewski.jpg?table=block&id=2301d398-8558-80d7-8e60-ee74a754cabe&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/07e22f96-4b54-4472-a704-1d703e083958/The_Tangled_Web_A_Guide_to_Securing_Modern_Web_Applications.pdf?table=block&id=2301d398-8558-80d7-8e60-ee74a754cabe&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=9NooNaY-pm9jlnbVhx2RX-8MDl_Jc9_jwCySGc6E5_g&downloadName=The+Tangled+Web+A+Guide+to+Securing+Modern+Web+Applications.pdf",
+      "file_url": "https://ftp.rubiya.kr/pdf/The%20Tagled%20Web%20A%20Guide%20to%20Securing%20Modern%20Web%20Applications.pdf",
       "tracks": [
         "Bug Bounty / Web App Pentesting"
       ],
@@ -3494,7 +3494,7 @@
       ],
       "summary": "The Web Application Hacker’s Handbook (2nd Edition) is a practical guide focused on application security. You’ll learn to secure cloud workloads and modern delivery pipelines, with concrete examples and workflows. Best for Intermediate–Advanced / AppSec / Web; assumed background: HTTP; Burp; coding helpful.",
       "cover_url": "https://security-books.notion.site/image/attachment%3Aa6b4a22e-854c-45e2-82aa-d9c98646c649%3AThe_Web_Application_Hackers_Handbook-_Finding_and_Exploiting_Security_Flaws_2nd_Edition_by_Dafydd_Stuttard_Marcus_Pinto.jpg?table=block&id=2301d398-8558-802c-8915-e7c28b024263&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/3fb4ba31-dbd0-4d06-b061-d5c429e1c9af/The_Web_Application_Hackers_Handbook.pdf?table=block&id=2301d398-8558-802c-8915-e7c28b024263&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=TLImaeG1AbvjvTUB1Krrm9oB8YfGA7BD5qP7qRBIDHs&downloadName=The+Web+Application+Hackers+Handbook.pdf",
+      "file_url": "https://edu.anarcho-copy.org/Against%20Security%20-%20Self%20Security/Dafydd%20Stuttard,%20Marcus%20Pinto%20-%20The%20web%20application%20hacker's%20handbook_%20finding%20and%20exploiting%20security%20flaws-Wiley%20(2011).pdf",
       "tracks": [
         "Bug Bounty / Web App Pentesting"
       ],
@@ -3658,7 +3658,7 @@
       ],
       "summary": "Web Application Security: Exploitation and Countermeasures for Modern Web Applications 1st Edition is a working-level guide to web application security. It focuses on common vuln classes, testing workflow, and practical exploitation.",
       "cover_url": "https://m.media-amazon.com/images/I/81JfBcwEH+L._UF1000,1000_QL80_.jpg",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/e393b052-022a-4caf-a43e-a93186ad6f0f/Oreilly_Web_Application_Security_by_Andrew_Hoffman.pdf?table=block&id=2301d398-8558-8022-bc39-f248101deec3&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=J2Goby0JfQP6Dki92IERbqUpOpmGKThF4QUH5iKMCFk&downloadName=%5BOreilly%5D+Web+Application+Security%2C+by+Andrew+Hoffman.pdf",
+      "file_url": "https://soclibrary.futa.edu.ng/books/Web%20Application%20Security%20(1).pdf",
       "tracks": [
         "Bug Bounty / Web App Pentesting",
         "Penetration Testing"
@@ -3689,7 +3689,7 @@
       ],
       "summary": "Web Hacking 101 - How to Make Money Hacking Ethically is a practical introduction to web application security. It focuses on common vuln classes, testing workflow, and practical exploitation.",
       "cover_url": "https://security-books.notion.site/image/attachment%3A0a235d73-3520-4d51-ab31-36ab02890e27%3Aweb_hacking_101.jpg?table=block&id=2301d398-8558-801e-b80c-cd9a10172f03&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&width=2000&userId=&cache=v2",
-      "file_url": "https://file.notion.so/f/f/091f6dde-6289-4f05-bb46-5e76d0772968/bf66887b-e148-4695-978f-122bfb5224b7/Web_Hacking_101.pdf?table=block&id=2301d398-8558-801e-b80c-cd9a10172f03&spaceId=091f6dde-6289-4f05-bb46-5e76d0772968&expirationTimestamp=1768744800000&signature=MKvVyQQYcRCxNerE9kXWegNi5ImhpGlS6lyyGPh0VU0&downloadName=Web+Hacking+101.pdf",
+      "file_url": "https://github.com/Xero-Zero/For-Bug-Bounty-Hunter-/blob/0bddd217c0cef32339d2e6d654f0c017d961bb0a/web-hacking-101.pdf",
       "tracks": [
         "Bug Bounty / Web App Pentesting"
       ],
