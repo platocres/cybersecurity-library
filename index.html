@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Cybersecurity Library</title>
+<style>
+:root{
+  --coverW:96px; --coverH:128px;
+  --bg:#0b0f14; --panel:#0f1622; --panel2:#0c1320; --text:#e7eef7; --muted:#9bb0c8;
+  --stroke:rgba(255,255,255,.08); --accent:#7ab7ff; --good:#53d86a; --bad:#ff5c5c;
+  --chip:#142236; --chip2:#111b2b;
+  --radius:16px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg,#0b0f14);color:var(--text,#e6edf3);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;line-height:1.4}
+a{color:var(--accent,#6aa6ff);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.topbar{position:sticky;top:0;z-index:20;background:rgba(11,15,20,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.topbar-inner{display:flex;gap:12px;align-items:center;padding:12px 16px}
+.brand{font-weight:800;letter-spacing:.2px}
+.views{display:flex;gap:8px;margin-left:auto}
+.viewbtn{border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.03);color:var(--text);padding:8px 10px;border-radius:999px;cursor:pointer}
+.viewbtn.active{background:rgba(106,166,255,.16);border-color:rgba(106,166,255,.35)}
+
+.wrap{width:100%;padding:14px 16px 40px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.block{min-width:220px;flex:1}
+.block.small{min-width:160px;flex:0 0 180px}
+.block.tiny{min-width:140px;flex:0 0 160px}
+.label{font-size:12px;color:var(--muted,#a7adbd);margin:0 0 6px 2px}
+.input, select{width:100%;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.10);color:var(--text);padding:10px 12px;border-radius:12px;outline:none}
+select{cursor:pointer}
+select, option{background-color:rgba(11,15,20,.98);color:var(--text,#e6edf3)}
+select:focus{border-color:rgba(106,166,255,.45)}
+
+.toggle{display:flex;border:1px solid rgba(255,255,255,.10);border-radius:12px;overflow:hidden}
+.toggle button{flex:1;border:0;background:transparent;color:var(--muted);padding:10px 10px;cursor:pointer}
+.toggle button.active{background:rgba(255,255,255,.06);color:var(--text)}
+
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.pill{display:flex;gap:8px;align-items:center;padding:8px 10px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.03);border-radius:999px}
+.clear{margin-left:auto;border:1px solid rgba(255,255,255,.10);background:transparent;color:var(--muted);padding:8px 10px;border-radius:12px;cursor:pointer}
+.clear:hover{color:var(--text);border-color:rgba(255,255,255,.18)}
+.count{color:var(--muted);font-size:13px}
+
+.layout{display:grid;grid-template-columns:340px 1fr;gap:14px;margin-top:14px}
+@media (max-width: 980px){.layout{grid-template-columns:1fr}}
+
+.sidebar{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02);border-radius:16px;padding:12px;position:sticky;top:70px;align-self:start}
+@media (max-width: 980px){.sidebar{position:relative;top:auto}}
+.sideTitle{font-weight:800;margin:2px 0 10px}
+.cat{border-top:1px solid rgba(255,255,255,.06);padding-top:10px;margin-top:10px}
+.catHead{display:flex;justify-content:space-between;align-items:center;cursor:pointer;user-select:none}
+.catName{font-weight:700}
+.chev{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.10);color:var(--text);padding:7px 10px;border-radius:999px;cursor:pointer;font-size:13px}
+.chip.on{background:rgba(106,166,255,.16);border-color:rgba(106,166,255,.35)}
+
+.content{min-width:0}
+.section{margin-top:8px}
+.accordionHead{display:flex;justify-content:space-between;align-items:center;gap:10px;
+  padding:10px 12px;border:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.02);border-radius:14px;cursor:pointer;user-select:none}
+.accordionHead h2{margin:0;font-size:16px}
+.accordionMeta{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:12px}
+.accordionChevron{color:var(--muted)}
+.accordionBody{margin-top:10px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+
+.card{border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.015));border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.cover{width:100%;aspect-ratio:2/3;object-fit:cover;background:#0f131a}
+.body{padding:10px 10px 12px;display:flex;flex-direction:column;gap:8px}
+.title{font-weight:800;line-height:1.15}
+.subline{font-size:12px;color:var(--muted)}
+.summary{font-size:13px;color:#cfd4e3;line-height:1.35;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;min-height:68px}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.badge{font-size:12px;color:var(--muted);border:1px solid rgba(255,255,255,.10);background:rgba(0,0,0,.10);padding:5px 8px;border-radius:999px;cursor:pointer}
+.actions{margin-top:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.03);color:var(--text);padding:8px 10px;border-radius:12px;cursor:pointer;font-weight:700}
+.btn.primary{background:rgba(106,166,255,.16);border-color:rgba(106,166,255,.35)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+.pathWrap{border-top:1px solid rgba(255,255,255,.06);padding-top:8px;margin-top:6px}
+.pathList{margin:0;padding-left:18px;color:#cfd4e3;font-size:13px}
+
+.modalOverlay{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:center;justify-content:center;z-index:50;padding:18px}
+.modal{max-width:900px;width:100%;max-height:90vh;overflow:auto;border-radius:18px;border:1px solid rgba(255,255,255,.12);
+  background:rgba(11,15,20,.96);backdrop-filter:blur(10px)}
+.modalInner{display:grid;grid-template-columns:240px 1fr;gap:14px;padding:14px}
+@media (max-width: 720px){.modalInner{grid-template-columns:1fr}}
+.modalCover{width:100%;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.10)}
+.modalCover img{width:100%;height:auto;display:block}
+.modalTitle{font-weight:900;font-size:18px;margin:0}
+.modalClose{margin-left:auto}
+.modalText{color:#d7dbea;font-size:14px;line-height:1.45}
+.kv{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.kv .badge{cursor:pointer}
+.modalTop{display:flex;gap:10px;align-items:flex-start}
+
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">The Cybersecurity Library</div>
+    <div class="views">
+      <button class="viewbtn active" data-view="subject">By Subject</button>
+      <button class="viewbtn" data-view="az">A–Z</button>
+      <button class="viewbtn" data-view="tracks">Tracks</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="block">
+      <div class="label">Search</div>
+      <input id="q" class="input" placeholder="Title, tags, publisher, difficulty…" />
+    </div>
+    <div class="block small">
+      <div class="label">Publisher</div>
+      <select id="publisher"></select>
+    </div>
+    <div class="block small">
+      <div class="label">Difficulty</div>
+      <select id="difficulty"></select>
+    </div>
+    <div class="block small">
+      <div class="label">Tag logic</div>
+      <div class="toggle">
+        <button id="andBtn" class="active" type="button">AND</button>
+        <button id="orBtn" type="button">OR</button>
+      </div>
+    </div>
+    <div class="block tiny">
+      <div class="label">Summaries</div>
+      <div class="toggle">
+        <button id="sumOn" class="active" type="button">On</button>
+        <button id="sumOff" type="button">Off</button>
+      </div>
+    </div>
+    <div class="block tiny">
+      <div class="label">Reading paths</div>
+      <div class="toggle">
+        <button id="pathOn" class="active" type="button">On</button>
+        <button id="pathOff" type="button">Off</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="meta">
+    <div class="pill"><span class="subline">Selected tags:</span> <span id="selTags" class="subline">none</span></div>
+    <div class="pill"><span class="subline">View:</span> <span id="viewName" class="subline">By Subject</span></div>
+    <div class="count" id="count"></div>
+    <button id="clearAll" class="clear">Clear</button>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sideTitle">Tags</div>
+      <div id="tagCats"></div>
+    </aside>
+
+    <section class="content">
+      <div class="toolsRow" id="subjectTools" style="display:none;margin-bottom:10px">
+        <button class="btn" id="expandAll" type="button">Expand all</button>
+        <button class="btn" id="collapseAll" type="button">Collapse all</button>
+      </div>
+      <div id="view"></div>
+    </section>
+  </div>
+</div>
+
+<!-- Modal -->
+<div id="modalOverlay" class="modalOverlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modalInner">
+      <div class="modalCover"><img id="mCover" src="" alt=""></div>
+      <div>
+        <div class="modalTop">
+          <div>
+            <h3 id="mTitle" class="modalTitle"></h3>
+            <div id="mMeta" class="subline"></div>
+          </div>
+          <button id="mClose" class="btn modalClose" type="button">Close</button>
+        </div>
+        <div class="kv" id="mBadges"></div>
+        <div style="margin-top:10px" id="mSummaryBlock">
+          <div class="label" style="margin:0 0 6px 2px">Summary</div>
+          <div class="modalText" id="mSummary"></div>
+        </div>
+        <div style="margin-top:10px" id="mPathBlock">
+          <div class="label" style="margin:0 0 6px 2px">Suggested Reading Path</div>
+          <ol class="pathList" id="mPath"></ol>
+        </div>
+        <div class="actions" style="margin-top:12px">
+          <a id="mRead" class="btn primary" href="#" target="_blank" rel="noreferrer noopener">Read</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const LS = {
+  mode: 'lib.mode',
+  tags: 'lib.tags',
+  publisher: 'lib.publisher',
+  difficulty: 'lib.difficulty',
+  sum: 'lib.showSummaries',
+  path: 'lib.showPaths',
+  trackPick: 'lib.trackPick'
+};
+
+const state = {
+  view: 'subject',
+  mode: localStorage.getItem(LS.mode) || 'and',
+  selectedTags: new Set(JSON.parse(localStorage.getItem(LS.tags) || '[]')),
+  q: '',
+  publisher: localStorage.getItem(LS.publisher) || 'All',
+  difficulty: localStorage.getItem(LS.difficulty) || 'All',
+  showSummaries: (localStorage.getItem(LS.sum) ?? 'on') === 'on',
+  showPaths: (localStorage.getItem(LS.path) ?? 'on') === 'on',
+  openSubjects: new Set(),
+  openTracks: new Set(),
+  trackPick: localStorage.getItem(LS.trackPick) || 'ALL',
+};
+let DATA = null;
+
+function esc(s){return (s||'').toString().replace(/[&<>"']/g,m=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));}
+
+fetch('./library_merged.json')
+  .then(r=>r.json())
+  .then(j => { DATA = j; init(); render(); })
+  .catch(err => {
+    document.getElementById('view').innerHTML = '<div style="padding:14px;color:#ffb4b4">Failed to load library_merged_v2.json. Put it next to index.html and serve over HTTP/HTTPS.</div>';
+    console.error(err);
+  });
+
+function init(){
+  document.querySelectorAll('.viewbtn').forEach(b=>{
+    b.onclick = () => {
+      document.querySelectorAll('.viewbtn').forEach(x=>x.classList.remove('active'));
+      b.classList.add('active');
+      state.view = b.dataset.view;
+      document.getElementById('viewName').textContent = b.textContent;
+      document.getElementById('subjectTools').style.display = state.view==='subject' ? '' : 'none';
+      render();
+    };
+  });
+
+  const q = document.getElementById('q');
+  q.addEventListener('input', () => { state.q = q.value.trim().toLowerCase(); render(); });
+
+  document.getElementById('andBtn').onclick = () => { state.mode='and'; persist(); syncToggles(); render(); };
+  document.getElementById('orBtn').onclick  = () => { state.mode='or';  persist(); syncToggles(); render(); };
+
+  document.getElementById('sumOn').onclick  = () => { state.showSummaries=true; persist(); syncToggles(); render(); };
+  document.getElementById('sumOff').onclick = () => { state.showSummaries=false; persist(); syncToggles(); render(); };
+  document.getElementById('pathOn').onclick  = () => { state.showPaths=true; persist(); syncToggles(); render(); };
+  document.getElementById('pathOff').onclick = () => { state.showPaths=false; persist(); syncToggles(); render(); };
+
+  document.getElementById('clearAll').onclick = () => {
+    state.selectedTags.clear(); state.q=''; q.value='';
+    state.publisher='All'; state.difficulty='All';
+    state.mode='and';
+    state.showSummaries=true;
+    state.showPaths=true;
+    state.trackPick='ALL';
+    persist();
+    syncSelects();
+    syncToggles();
+    render();
+  };
+
+  const pubs = Array.from(new Set(DATA.books.map(b=>b.publisher).filter(Boolean))).sort((a,b)=>a.localeCompare(b));
+  const pubSel = document.getElementById('publisher');
+  pubSel.innerHTML = ['All', ...pubs].map(p=>`<option>${esc(p)}</option>`).join('');
+  pubSel.value = state.publisher;
+  pubSel.onchange = () => { state.publisher = pubSel.value; persist(); render(); };
+
+  const diffs = Array.from(new Set(DATA.books.map(b=>b.difficulty).filter(Boolean))).sort((a,b)=>a.localeCompare(b));
+  const difSel = document.getElementById('difficulty');
+  difSel.innerHTML = ['All', ...diffs].map(d=>`<option>${esc(d)}</option>`).join('');
+  difSel.value = state.difficulty;
+  difSel.onchange = () => { state.difficulty = difSel.value; persist(); render(); };
+
+  document.getElementById('expandAll').onclick = () => { state.openSubjects = new Set(getSubjectNames()); render(); };
+  document.getElementById('collapseAll').onclick = () => { state.openSubjects.clear(); render(); };
+
+  buildTagSidebar();
+  syncToggles();
+  syncSelects();
+
+  state.openSubjects = new Set(getSubjectNames());
+  state.openTracks = new Set((DATA.tracks||[]).map(t=>t.name));
+  document.getElementById('subjectTools').style.display = '';
+
+  // modal
+  const overlay = document.getElementById('modalOverlay');
+  document.getElementById('mClose').onclick = closeModal;
+  overlay.addEventListener('click', (e)=>{ if(e.target === overlay) closeModal(); });
+  document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeModal(); });
+}
+
+function persist(){
+  localStorage.setItem(LS.mode, state.mode);
+  localStorage.setItem(LS.tags, JSON.stringify(Array.from(state.selectedTags)));
+  localStorage.setItem(LS.publisher, state.publisher);
+  localStorage.setItem(LS.difficulty, state.difficulty);
+  localStorage.setItem(LS.sum, state.showSummaries ? 'on' : 'off');
+  localStorage.setItem(LS.path, state.showPaths ? 'on' : 'off');
+  localStorage.setItem(LS.trackPick, state.trackPick);
+}
+function syncToggles(){
+  document.getElementById('andBtn').classList.toggle('active', state.mode==='and');
+  document.getElementById('orBtn').classList.toggle('active', state.mode==='or');
+  document.getElementById('sumOn').classList.toggle('active', state.showSummaries);
+  document.getElementById('sumOff').classList.toggle('active', !state.showSummaries);
+  document.getElementById('pathOn').classList.toggle('active', state.showPaths);
+  document.getElementById('pathOff').classList.toggle('active', !state.showPaths);
+}
+function syncSelects(){
+  document.getElementById('publisher').value = state.publisher;
+  document.getElementById('difficulty').value = state.difficulty;
+}
+
+function buildTagSidebar(){
+  const host = document.getElementById('tagCats');
+  host.innerHTML = '';
+  const cats = DATA.tag_categories || {};
+  const present = new Map();
+  DATA.books.forEach(b => (b.tags||[]).forEach(t => present.set(t, (present.get(t)||0)+1)));
+
+  Object.keys(cats).forEach((cat, idx)=>{
+    const wrap = document.createElement('div');
+    wrap.className = 'cat';
+    const openDefault = idx < 2;
+    wrap.dataset.open = openDefault ? '1' : '0';
+    wrap.innerHTML = `
+      <div class="catHead">
+        <div class="catName">${esc(cat)}</div>
+        <div class="chev">${openDefault ? '▼' : '▶'}</div>
+      </div>
+      <div class="chips" style="${openDefault ? '' : 'display:none'}"></div>
+    `;
+    const head = wrap.querySelector('.catHead');
+    const chev = wrap.querySelector('.chev');
+    const chips = wrap.querySelector('.chips');
+    head.onclick = () => {
+      const isOpen = wrap.dataset.open === '1';
+      wrap.dataset.open = isOpen ? '0' : '1';
+      chips.style.display = isOpen ? 'none' : '';
+      chev.textContent = isOpen ? '▶' : '▼';
+    };
+
+    (cats[cat] || [])
+      .filter(t => present.has(t))
+      .sort((a,b)=>a.localeCompare(b))
+      .forEach(t => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'chip';
+        btn.textContent = `${t} · ${present.get(t)}`;
+        btn.onclick = () => toggleTag(t);
+        chips.appendChild(btn);
+      });
+
+    host.appendChild(wrap);
+  });
+}
+
+function toggleTag(t){
+  if(state.selectedTags.has(t)) state.selectedTags.delete(t);
+  else state.selectedTags.add(t);
+  persist();
+  render();
+}
+
+function matchesBook(b){
+  if(state.publisher !== 'All' && (b.publisher||'') !== state.publisher) return false;
+  if(state.difficulty !== 'All' && (b.difficulty||'') !== state.difficulty) return false;
+
+  if(state.selectedTags.size){
+    const bt = new Set((b.tags||[]));
+    if(state.mode==='and'){
+      for(const t of state.selectedTags) if(!bt.has(t)) return false;
+    } else {
+      let ok = false;
+      for(const t of state.selectedTags) if(bt.has(t)) { ok = true; break; }
+      if(!ok) return false;
+    }
+  }
+
+  // search only affects subject + az views by design (not tracks)
+  if(state.q && state.view !== 'tracks'){
+    const hay = [
+      b.title, b.publisher, b.subject, b.difficulty,
+      (b.tags||[]).join(' '),
+      (b.variants||[]).join(' '),
+      (b.tracks||[]).join(' ')
+    ].join(' ').toLowerCase();
+    if(!hay.includes(state.q)) return false;
+  }
+  return true;
+}
+
+function getSubjectNames(){
+  const s = new Set();
+  DATA.books.forEach(b => s.add(b.subject || 'Other'));
+  return Array.from(s).sort((a,b)=>a.localeCompare(b));
+}
+
+function render(){
+  document.getElementById('selTags').textContent = state.selectedTags.size ? Array.from(state.selectedTags).join(', ') : 'none';
+  document.querySelectorAll('.chip').forEach(ch=>{
+    const name = ch.textContent.split(' · ')[0];
+    ch.classList.toggle('on', state.selectedTags.has(name));
+  });
+
+  const filtered = DATA.books.filter(matchesBook);
+  document.getElementById('count').textContent = `${filtered.length} books`;
+
+  const view = document.getElementById('view');
+  view.innerHTML = '';
+
+  if(state.view === 'subject'){
+    const by = {};
+    filtered.forEach(b => {
+      const s = b.subject || 'Other';
+      (by[s] ||= []).push(b);
+    });
+    Object.keys(by).sort((a,b)=>a.localeCompare(b)).forEach(s=>{
+      const sec = document.createElement('div');
+      sec.className = 'section';
+      const open = state.openSubjects.has(s);
+
+      const head = document.createElement('div');
+      head.className = 'accordionHead';
+      head.innerHTML = `
+        <h2>${esc(s)}</h2>
+        <div class="accordionMeta">
+          <span>${by[s].length}</span>
+          <span class="accordionChevron">${open ? '▼' : '▶'}</span>
+        </div>
+      `;
+      head.onclick = () => {
+        if(state.openSubjects.has(s)) state.openSubjects.delete(s);
+        else state.openSubjects.add(s);
+        render();
+      };
+      sec.appendChild(head);
+
+      if(open){
+        const body = document.createElement('div');
+        body.className = 'accordionBody';
+        const g = document.createElement('div');
+        g.className = 'grid';
+        by[s].sort((a,b)=>a.title.localeCompare(b.title)).forEach(b=>g.appendChild(card(b)));
+        body.appendChild(g);
+        sec.appendChild(body);
+      }
+
+      view.appendChild(sec);
+    });
+    return;
+  }
+
+  if(state.view === 'az'){
+    const g = document.createElement('div');
+    g.className = 'grid';
+    filtered.slice().sort((a,b)=>a.title.localeCompare(b.title)).forEach(b=>g.appendChild(card(b)));
+    view.appendChild(g);
+    return;
+  }
+
+  if(state.view === 'tracks'){
+    // track dropdown
+    const top = document.createElement('div');
+    top.className = 'section';
+    top.style.marginBottom = '10px';
+    top.innerHTML = `
+      <div class="controls" style="margin:0">
+        <div class="block small" style="flex:0 0 320px;min-width:260px">
+          <div class="label">Choose track…</div>
+          <select id="trackPick"></select>
+        </div>
+      </div>
+    `;
+    view.appendChild(top);
+    const sel = top.querySelector('#trackPick');
+    const trackNames = (DATA.tracks||[]).map(t=>t.name);
+    sel.innerHTML = [`<option value="ALL">All Tracks</option>`, ...trackNames.map(n=>`<option value="${esc(n)}">${esc(n)}</option>`)].join('');
+    sel.value = state.trackPick;
+    sel.onchange = () => { state.trackPick = sel.value; persist(); render(); };
+
+    const wrap = document.createElement('div');
+    wrap.className = 'section';
+
+    const showTracks = (DATA.tracks||[]).filter(t => state.trackPick === 'ALL' ? true : t.name === state.trackPick);
+
+    showTracks.forEach(t=>{
+      const open = state.openTracks.has(t.name) || state.trackPick !== 'ALL'; // single track: keep open
+      const sec = document.createElement('div');
+      sec.className = 'section';
+
+      const head = document.createElement('div');
+      head.className = 'accordionHead';
+      head.innerHTML = `
+        <h2>${esc(t.name)}</h2>
+        <div class="accordionMeta">
+          <span class="accordionChevron">${open ? '▼' : '▶'}</span>
+        </div>
+      `;
+      head.onclick = () => {
+        if(state.openTracks.has(t.name)) state.openTracks.delete(t.name);
+        else state.openTracks.add(t.name);
+        render();
+      };
+      sec.appendChild(head);
+
+      const desc = document.createElement('div');
+      desc.className = 'subline';
+      desc.style.margin = '10px 0 10px 2px';
+      desc.textContent = t.description || '';
+      sec.appendChild(desc);
+
+      if(open){
+        const g = document.createElement('div');
+        g.className = 'grid';
+        const list = (t.book_ids||[]).map(id => DATA.books.find(b=>b.id===id)).filter(Boolean).filter(matchesBook);
+        list.forEach(b=>g.appendChild(card(b)));
+        sec.appendChild(g);
+      }
+
+      wrap.appendChild(sec);
+    });
+
+    view.appendChild(wrap);
+    return;
+  }
+}
+
+function card(b){
+  const d = document.createElement('div');
+  d.className = 'card';
+
+  const tagBadges = (b.tags||[]).slice(0,10).map(t=>`<span class="badge" data-tag="${esc(t)}">${esc(t)}</span>`).join('');
+  const trackBadges = (b.tracks||[]).slice(0,2).map(t=>`<span class="badge">${esc(t)}</span>`).join('');
+  const fileUrl = (b.file_url||'').trim();
+  const summary = state.showSummaries ? (b.summary||'') : '';
+  const showPath = state.showPaths && (b.reading_path||[]).length;
+
+  d.innerHTML = `
+    <img class="cover" src="${esc(b.cover_url||'')}" alt="">
+    <div class="body">
+      <div class="title">${esc(b.title)}</div>
+      <div class="subline">${esc(b.publisher||'')} • ${esc(b.subject||'')}</div>
+      <div class="badges">
+        ${b.difficulty ? `<span class="badge">${esc(b.difficulty)}</span>` : ''}
+        ${trackBadges}
+      </div>
+      ${state.showSummaries ? `<div class="summary">${esc(summary)}</div>` : ''}
+      <div class="badges">${tagBadges}</div>
+      ${showPath ? `<div class="pathWrap"><div class="subline">Suggested Reading Path</div><div class="subline">${(b.reading_path||[]).slice(0,2).map(esc).join(' • ')}${(b.reading_path||[]).length>2 ? ' • …' : ''}</div></div>` : ''}
+      <div class="actions">
+        ${fileUrl ? `<a class="btn primary" href="${esc(fileUrl)}" target="_blank" rel="noreferrer noopener">Read</a>` : `<button class="btn primary" disabled>Read</button>`}
+        <button class="btn" type="button" data-more="1">More</button>
+      </div>
+    </div>
+  `;
+
+  d.querySelectorAll('[data-tag]').forEach(el=>{
+    el.onclick = () => toggleTag(el.getAttribute('data-tag'));
+  });
+
+  d.querySelector('[data-more]').onclick = () => openModal(b);
+
+  return d;
+}
+
+function openModal(b){
+  const overlay = document.getElementById('modalOverlay');
+  document.getElementById('mCover').src = b.cover_url || '';
+  document.getElementById('mTitle').textContent = b.title || '';
+  document.getElementById('mMeta').textContent = [b.publisher, b.subject, b.difficulty].filter(Boolean).join(' • ');
+
+  const badges = document.getElementById('mBadges');
+  badges.innerHTML = '';
+  (b.tags||[]).forEach(t=>{
+    const s = document.createElement('span');
+    s.className = 'badge';
+    s.textContent = t;
+    s.onclick = () => { toggleTag(t); closeModal(); };
+    badges.appendChild(s);
+  });
+
+  const sumBlock = document.getElementById('mSummaryBlock');
+  sumBlock.style.display = state.showSummaries ? '' : 'none';
+  document.getElementById('mSummary').textContent = b.summary || '';
+
+  const pathBlock = document.getElementById('mPathBlock');
+  pathBlock.style.display = (state.showPaths && (b.reading_path||[]).length) ? '' : 'none';
+  const ol = document.getElementById('mPath');
+  ol.innerHTML = '';
+  (b.reading_path||[]).forEach(x=>{
+    const li = document.createElement('li');
+    li.textContent = x;
+    ol.appendChild(li);
+  });
+
+  const read = document.getElementById('mRead');
+  const url = (b.file_url||'').trim();
+  read.style.display = url ? '' : 'none';
+  read.href = url || '#';
+
+  overlay.style.display = 'flex';
+}
+function closeModal(){
+  const overlay = document.getElementById('modalOverlay');
+  overlay.style.display = 'none';
+}
+</script>
+
+</body>
+</html>
